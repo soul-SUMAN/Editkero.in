@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editkaro.in | Video & Social Media Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">Editkaro.in</div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- A subtle video background to grab attention -->
+        <video class="hero-bg-video" autoplay muted loop playsinline>
+            <source src="./videos/hero.mp4" type="video/mp4">
+           
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>We bring your vision to life.</h1>
+            <p>Creative video editing for brands, content creators & more.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="portfolio-intro">
+                <h2>Our Portfolio</h2>
+                <p>Explore a selection of our best work across various categories.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="short-form">Short-Form Videos</button>
+                <button class="filter-btn" data-filter="long-form">Long-Form Videos</button>
+                <button class="filter-btn" data-filter="gaming">Gaming Videos</button>
+                <button class="filter-btn" data-filter="football">Football Edits</button>
+                <button class="filter-btn" data-filter="e-commerce">E-commerce Ads</button>
+                <button class="filter-btn" data-filter="documentary">Documentary Style</button>
+                <button class="filter-btn" data-filter="anime">Anime Videos</button>
+            </div>
+
+            <!-- Video Grid -->
+            <div class="video-grid">
+                
+                <div class="video-item" data-category="short-form">
+                    <video poster="./image/social media.jpg" muted playsinline>
+                        <source src="./videos/social media.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Social Media Ad</h3>
+                        <p>Short-form video for a brand campaign.</p>
+                    </div>
+                </div>
+                
+                <div class="video-item" data-category="gaming">
+                    <video poster="./image/gaming.png" muted playsinline>
+                        <source src="./videos/gaming.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Gaming Montage</h3>
+                        <p>Cinematic highlights from a gaming stream.</p>
+                    </div>
+                </div>
+                
+                <div class="video-item" data-category="e-commerce">
+                    <video poster="./image/e-commers.png" muted playsinline>
+                        <source src="./videos/e-commers.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Product Showcase</h3>
+                        <p>An ad showcasing a new product line.</p>
+                    </div>
+                </div>
+               
+                
+                <div class="video-item" data-category="gaming">
+                    <video poster="./image/vr gaming.jpeg" muted playsinline>
+                        <source src="./videos/vr gaming.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>VR Gameplay Edit</h3>
+                        <p>Highlights of an immersive VR gaming session.</p>
+                    </div>
+                </div>
+
+                <div class="video-item" data-category="long-form">
+                    <video poster="./image/travel.png" muted playsinline>
+                        <source src="./videos/travel.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Travel Vlog</h3>
+                        <p>Long-form travel documentary-style video.</p>
+                    </div>
+                </div>
+
+
+                <div class="video-item" data-category="anime">
+                    <video poster="./image/anime.png" muted playsinline>
+                        <source src="./videos/anime.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Anime Edit</h3>
+                        <p>Anime music video with synchronized cuts.</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Lightbox (Modal) -->
+    <div class="video-lightbox" id="video-lightbox">
+        <span class="close-btn">&times;</span>
+        <div class="lightbox-content">
+            <video class="lightbox-video" controls playsinline></video>
+        </div>
+    </div>
+
+     <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-grid">
+                
+                <!-- Contact Details -->
+                <div class="contact-card contact-details">
+                    <h3>Contact Details</h3>
+                    <p><strong>Email:</strong> <a href="mailto:contact@editkaro.in">contact@editkaro.in</a></p>
+                    <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+                    <p><strong>Address:</strong><br>123 Creative Street<br>New Delhi, India</p>
+                </div>
+
+                <!-- Mail Section (Contact Form) -->
+                <div class="contact-card contact-form">
+                    <h3>Send us a Message</h3>
+                    <form action="#" method="POST">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                        
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                        
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+                
+                <!-- Reviews & Testimonials -->
+                <div class="contact-card">
+                    <h3>What our Clients Say</h3>
+                    <div class="review-section">
+                        <div class="review-card">
+                            <p>"Editkaro.in exceeded our expectations! Their edits were clean, professional, and delivered on time. Highly recommended!"</p>
+                            <span class="reviewer">— Jane Doe, TechCorp</span>
+                        </div>
+                        <div class="review-card">
+                            <p>"The team is incredibly creative and understood our vision perfectly. Our social media engagement has never been higher."</p>
+                            <span class="reviewer">— John Smith, StartupX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Media Section -->
+            <div class="social-media">
+                <a href="https://instagram.com" target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path></svg>
+                </a>
+                <a href="https://twitter.com" target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-twitter"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3.03 10.9 10.9 0 0 1-9-4.59 4.48 4.48 0 0 0 1.05 5.61 4.49 4.49 0 0 1-2-.55 4.49 4.49 0 0 0 3.6 4.44 4.48 4.48 0 0 1-2.02.08 4.49 4.49 0 0 0 4.16 3.16 9 9 0 0 1-5.6 1.94 10.9 10.9 0 0 1-1.07-.06 15.23 15.23 0 0 0 8.24 2.42c9.85 0 15.2-8.2 15.2-15.2 0-.23 0-.46-.01-.69A10.65 10.65 0 0 0 24 4.39z"></path></svg>
+                </a>
+                <a href="https://youtube.com" target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-youtube"><path d="M22.54 6.42a2.78 2.78 0 0 0-2-2C18.66 4 12 4 12 4s-6.66 0-8.54.42a2.78 2.78 0 0 0-2 2C2 8.35 2 12 2 12s0 3.65.46 5.58a2.78 2.78 0 0 0 2 2C5.34 20 12 20 12 20s6.66 0 8.54-.42a2.78 2.78 0 0 0 2-2C22 15.65 22 12 22 12s0-3.65-.46-5.58z"></path><polygon points="10 15 15 12 10 9 10 15"></polygon></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Made for VaultofCodes Mini Project | © 2025</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
